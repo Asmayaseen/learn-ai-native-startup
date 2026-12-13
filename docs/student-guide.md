@@ -198,6 +198,14 @@ The 31 classes take you through the README's milestones, so you can show somethi
 
 # Part 1: The academy and how classes work
 
+## The big idea: outcome as a service
+
+Clients don't pay for software. They pay for work that is done, and done right. In a [short keynote](https://www.facebook.com/share/v/1FLUJtzSXp/) in December 2026, the innovation strategist Shawn Kanungo put it this way: "SaaS is dead," and "long live outcome as a service." It is one speaker's view, not proof, but it is the economic theme of *The AI Agent Factory* and of this academy. The book's [outcome as a service](https://agentfactory.panaversity.org/from-skills-to-income/sell-the-work-not-the-software/#outcome-as-a-service-the-theme-of-this-book) section makes the full case.
+
+> **AI Workers are the means. Trusted outcomes are the value. Human accountability is the foundation.**
+
+In this academy you turn it into a company. You choose one vertical and decide whether to sell finished work or software (step 7), price one accepted result before you build (step 13), and charge per accepted result (step 37). Before you price an outcome, pin down what counts as one: the defined result, how it is accepted, the evidence, who answers for mistakes, and the margin.
+
 ## What a venture-building academy is
 
 A bootcamp teaches a skill by doing real work, step by step, instead of listening to lectures. This academy goes one further: it makes you **build a company**, one venture carried from an idea to a business that runs without you, with a gate at every stage that you pass only with real evidence. Here is how it works:
