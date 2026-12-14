@@ -246,7 +246,7 @@ Every class is work on one company, so every feature has a business reason. By d
 
 **Real people stay out of Git.** Roles, never names; anonymized interview notes (role, segment, size band, date); consent at the start of every conversation; recordings, raw notes and contact lists outside the repo. [Privacy and evidence](privacy-and-evidence.md) has the full rules.
 
-**After the academy: your own domain.** Once step 51 is done, you can make a [Domain Switch Fork](domain-switch-fork.md): copy your finished company and rewrite it, with your AI, for your own domain or a client's problem. It is outside the classes and not graded, but it is the point: **you never start your own startup from a blank page.**
+**After the academy: your own domain.** Once the whole worked example is done (step 51, then Parts II and III on Ledger Desk), or step 51 if you stop at Part I, you can make a [Domain Switch Fork](domain-switch-fork.md): copy your finished company and rewrite it, with your AI, for your own domain or a client's problem. It is outside the classes and not graded, but it is the point: **you never start your own startup from a blank page.**
 
 **What you build, class by class:**
 
