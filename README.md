@@ -508,7 +508,7 @@ This academy follows the **Panaversity AI Method** ([How the Panaversity team wo
 - [Work with your coding agent and GitHub Desktop](docs/your-coding-agent-and-github-desktop.md): the Code tab of Claude Desktop (or Codex or OpenCode) beside GitHub Desktop, set up once, the ten moves of every step, and prompts for each moment
 - [Privacy and evidence](docs/privacy-and-evidence.md): the rules for real people's data, and proving your evidence is real
 - [Costs](docs/costs.md): what you pay for, the limits to set first, and cleanup
-- [The Quratulain Zero-Cost AI Workflow](docs/quratulain-zero-cost-ai-workflow.md): how to build for $0 with Codex on ChatGPT's free plan and a free AI API
+- [The Quratulain Zero-Cost AI Workflow](docs/quratulain-zero-cost-ai-workflow.md): how to build for $0 with Codex on ChatGPT's free plan or OpenCode with a free model, hosted or local, and a free AI API
 - [The Universal AI Application](docs/universal-ai-application.md): what it is, why it matters now, what you own, the architecture layer by layer, one request traced through it and the steps that build each part
 - [How to Become a Forward Deployed Engineer](docs/becoming-an-fde.md): the FDE role, skills, hiring and a first 90-day deployment, with a seven-step playbook for becoming an insider in an industry; adapted with permission from Muhammad Usman Akbar's seminar
 - [The Domain Switch Fork](docs/domain-switch-fork.md): after Part IV (or step 51, if you stop at Part I), turn your finished Ledger Desk into your own company or a client's solution: what you keep, rewrite and redo, the domains you can choose and the types of problem you can solve
