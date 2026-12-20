@@ -109,6 +109,12 @@ Each idea has its steps. You choose one vertical, one body of work, and decide w
 
 > **AI Workers are the means. Trusted outcomes are the value. Human accountability is the foundation.**
 
+Three more lines guide how you work in this academy:
+
+- **Humans define intent. AI Workers execute. Humans verify outcomes.** How people and AI Workers share the work.
+- **Build. Govern. Verify. Improve.** How you look after an AI Worker over its whole life. The [Panaversity AI Method](docs/panaversity-ai-method.md#what-each-step-leaves-behind) shows the steps where you do each part.
+- **The platforms are rented. The knowledge and the controls are yours.** Why you keep the knowledge, the rules and the tests yourself, whatever model or platform runs the work.
+
 ## Why a venture-building academy
 
 Building is no longer the hard part. With Claude Code (or Codex) as co-founder, developer and domain expert, one founder can often ship in weeks what used to take a team months, though production engineering, regulation and professional judgment still set real limits. So the founders who win are the ones who choose well what to build, prove it with real people before they build it, keep every worker earning more than it costs, and build a company that keeps running when they step out of the loop.
