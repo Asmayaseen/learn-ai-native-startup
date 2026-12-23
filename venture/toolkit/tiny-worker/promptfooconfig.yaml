@@ -1,0 +1,17 @@
+description: "Ledger Desk tiny-worker evaluation (code check first, rubric judge for reason)"
+prompts:
+  - "{{input}}"
+providers:
+  - id: file://provider.ts
+    config:
+      model: frontier
+  - id: file://provider.ts
+    config:
+      model: economy
+defaultTest:
+  assert:
+    - type: javascript
+      value: "JSON.parse(output).category === context.vars.expected"
+    - type: llm-rubric
+      value: "Reason clearly explains why the category fits the bank line (sound, weak, or wrong)."
+tests: file://golden/cases.jsonl

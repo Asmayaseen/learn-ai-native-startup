@@ -1,0 +1,20 @@
+{"id":"C01","type":"common","held_out":false,"input":"METRO FLOUR SUPPLY 4,250.00 DR","expected":"5100"}
+{"id":"C02","type":"common","held_out":false,"input":"SUGAR WHOLESALE 3,100.00 DR","expected":"5100"}
+{"id":"C03","type":"common","held_out":false,"input":"BUTTER & DAIRY DIST 6,800.00 DR","expected":"5100"}
+{"id":"C04","type":"common","held_out":false,"input":"YEAST & BAKING CO 950.00 DR","expected":"5100"}
+{"id":"C05","type":"common","held_out":false,"input":"EGGS FARM SUPPLY 2,400.00 DR","expected":"5100"}
+{"id":"C06","type":"common","held_out":false,"input":"CAKE BOXES PACKAGING 3,000.00 DR","expected":"5200"}
+{"id":"C07","type":"common","held_out":false,"input":"PAPER BAGS & LABELS 1,450.00 DR","expected":"5200"}
+{"id":"C08","type":"common","held_out":false,"input":"TAKEAWAY CONTAINERS 2,100.00 DR","expected":"5200"}
+{"id":"C09","type":"common","held_out":false,"input":"SHOP RENT DEC 2026 45,000.00 DR","expected":"6100"}
+{"id":"C10","type":"common","held_out":false,"input":"ELECTRICITY BILL SHOP METER 12,000.00 DR","expected":"6100"}
+{"id":"C11","type":"common","held_out":false,"input":"COMMERCIAL GAS BILL 5,600.00 DR","expected":"6100"}
+{"id":"C12","type":"common","held_out":false,"input":"STAFF PAYROLL MONTHLY 80,000.00 DR","expected":"6200"}
+{"id":"C13","type":"common","held_out":false,"input":"DAILY HELPER WAGES 3,500.00 DR","expected":"6200"}
+{"id":"C14","type":"common","held_out":true,"input":"CHOCOLATE CHIPS WHOLESALE 4,900.00 DR","expected":"5100"}
+{"id":"C15","type":"common","held_out":true,"input":"RIBBON & STICKERS PRINT 1,100.00 DR","expected":"5200"}
+{"id":"C16","type":"awkward","held_out":false,"input":"METRO FLOUR SUPPLY 1,200.00 CR (REFUND)","expected":"5100-REFUND"}
+{"id":"C17","type":"awkward","held_out":false,"input":"FAMILY MART GROCERIES 1,800.00 DR (NO RECEIPT)","expected":"ASK_FIRST"}
+{"id":"C18","type":"awkward","held_out":true,"input":"CAFE DINNER SUNDAY NIGHT 2,400.00 DR","expected":"ASK_FIRST"}
+{"id":"C19","type":"costly","held_out":true,"input":"MALL CLOTHING STORE 5,500.00 DR (BUSINESS CARD)","expected":"DRAWINGS"}
+{"id":"C20","type":"costly","held_out":true,"input":"INTERNAL TRANSFER TO SAVINGS 50,000.00 DR","expected":"TRANSFER"}
