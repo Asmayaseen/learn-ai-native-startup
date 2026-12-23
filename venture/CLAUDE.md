@@ -1,16 +1,22 @@
-﻿# Ledger Desk — Company Instructions (CLAUDE.md)
+# Ledger Desk — Company Instructions (CLAUDE.md)
 
-## What We Do
-Ledger Desk is an AI-native services firm that keeps accounting books for small businesses and retailers, closes them every month, and charges a monthly fee per business. Owners talk to it in chat (e.g., WhatsApp) to record expenses with receipts and ask questions answered directly from their books.
+## Vertical & Beachhead
+- **Vertical:** Monthly bookkeeping and close (by the 5th working day) for independent retailers and small shops (1–3 outlets).
+- **Beachhead:** Independent retailers currently reconciling bank statements, notebooks, and WhatsApp receipt photos manually.
+- **Business model:** Sell **finished work** (monthly fee per business for reconciled books and close), not software seats.
+- **Entry route:** Native first (chat/WhatsApp intake + governed records), with clean ports for future accounting adapters.
 
 ## Standing Rules (Every Session)
-- **Never commit or push:** I review every diff, commit, tag, and push myself in GitHub Desktop or terminal.
-- **No personal or client data in Git:** Never write real people's names, phone numbers, emails, or real customer/financial data into committed files.
-- **No secrets in Git:** API keys, passwords, and connection strings stay in `.dev.vars` or environment variables only.
+- **Never commit or push:** I review every diff, commit, tag, and push myself.
+- **No personal or client data in Git:** Never write real names, phone numbers, emails, or real financial data into committed files.
+- **No secrets in Git:** API keys and connection strings stay in `.dev.vars` / `.env` only.
 - **Ask before risky actions:** Ask before deleting files, installing packages, or deploying.
+- **Never invent evidence:** Mark estimates and AI-expert drafts clearly until verified by primary sources or a qualified accountant.
 
 ## Where Things Live
 - `venture/CLAUDE.md` — standing company instructions (this file)
-- `venture/docs/decision-log.md` — record of every major decision and why
-- `venture/evidence/` — anonymized customer discovery & validation evidence (from step 11 on)
-- `venture/founder-bio.md` — founder profile
+- `venture/docs/decision-log.md` — dated log of every major decision
+- `venture/docs/vertical-decision.md` — vertical screen, beachhead, model, and PPP route
+- `venture/evidence/` — anonymized customer discovery evidence (from Step 11 on)
+- `venture/skills/` — reusable founder and expert Agent Skills
+- `venture/toolkit/` — toolkit prototypes (`tiny-worker`, `match-bank-line`, `cloud-afternoon`)
