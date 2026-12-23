@@ -16,3 +16,5 @@
 ## Post-Deploy Verification
 - Run the cross-tenant smoke suite against production using two dedicated test accounts (never reading real pilot customer data).
 - Verify health check and `correlationId` logging.
+## Compliance Check (Before Each Release)
+- Verify whether this release changes enture/docs/security/security-page.md, subprocessors.md, or questionnaire.md, and update them in the same PR.
