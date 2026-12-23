@@ -1,4 +1,4 @@
-# Vertical Decision — Ledger Desk (Draft)
+# Vertical Decision — Ledger Desk (Final — Idea Gate v1)
 
 ## 1. The Body of Work
 Keeping the accounting books for independent retailers and small shops (1–3 outlets) and closing them by the fifth working day of every month, delivering a reconciled profit-and-loss summary, expense breakdown, and list of missing receipts.
