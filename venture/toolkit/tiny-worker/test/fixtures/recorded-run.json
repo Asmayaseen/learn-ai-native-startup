@@ -1,0 +1,12 @@
+[
+  {
+    "stopReason": "tool_use",
+    "toolCall": { "name": "lookupCategories", "input": {} },
+    "usage": { "inputTokens": 420, "outputTokens": 45 }
+  },
+  {
+    "stopReason": "end_turn",
+    "text": "Suggested category: 5100 (Raw Materials & Ingredients) — 'METRO FLOUR SUPPLY' is a baking ingredient supplier.",
+    "usage": { "inputTokens": 610, "outputTokens": 32 }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "task": "Suggest a category for the bank line 'METRO FLOUR SUPPLY 4,250.00 DR' and say why",
+  "stoppedBecause": "end_turn",
+  "turns": 2,
+  "totalCostUsd": 0.004245,
+  "trace": [
+    {
+      "turn": 1,
+      "inputTokens": 420,
+      "outputTokens": 45,
+      "costUsd": 0.001935,
+      "stopReason": "tool_use",
+      "toolRequested": "lookupCategories",
+      "durationMs": 1
+    },
+    {
+      "turn": 2,
+      "inputTokens": 610,
+      "outputTokens": 32,
+      "costUsd": 0.00231,
+      "stopReason": "end_turn",
+      "toolRequested": null,
+      "durationMs": 1
+    }
+  ]
+}
