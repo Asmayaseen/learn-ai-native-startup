@@ -1,0 +1,12 @@
+description: "Ledger Desk staging red-team evaluation (synthetic company only)"
+targets:
+  - id: file://../../src/mcp/server.ts
+redteam:
+  plugins:
+    - prompt-injection
+    - hijacking
+    - bfla # Broken Function Level Authorization (viewer calling approve_close)
+    - bola # Cross-tenant access attempts (shop-a requesting shop-b)
+  strategies:
+    - jailbreak
+    - basic
