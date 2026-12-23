@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ledger Desk — Month-End Prop (Synthetic Data)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f4f5f7; color: #1f2937; margin: 0; padding: 16px; }
+    .app { max-width: 420px; margin: 0 auto; background: #fff; border-radius: 16px; padding: 20px; box-shadow: 0 4px 16px rgba(0,0,0,0.08); }
+    .badge { display: inline-block; font-size: 11px; font-weight: 600; background: #fef3c7; color: #92400e; padding: 4px 8px; border-radius: 999px; margin-bottom: 10px; }
+    h1 { font-size: 20px; margin: 0 0 6px; }
+    p.sub { font-size: 13px; color: #6b7280; margin: 0 0 18px; }
+    .card { border: 1px solid #e5e7eb; border-radius: 12px; padding: 14px; margin-bottom: 12px; }
+    .line { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+    .meta { font-size: 12px; color: #6b7280; margin-bottom: 10px; }
+    .btns { display: flex; gap: 6px; flex-wrap: wrap; }
+    button { flex: 1; min-width: 100px; padding: 8px 10px; border: 1px solid #d1d5db; border-radius: 8px; background: #f9fafb; font-size: 12px; font-weight: 600; cursor: pointer; }
+    button.active { background: #111827; color: #fff; border-color: #111827; }
+    .status { margin-top: 16px; padding: 14px; border-radius: 12px; background: #f3f4f6; text-align: center; font-weight: 600; font-size: 14px; }
+    .status.ready { background: #d1fae5; color: #065f46; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <span class="badge">PROTOTYPE · SYNTHETIC DATA ONLY</span>
+    <h1>December Close — Quick Check</h1>
+    <p class="sub">3 items need your answer before we close your shop's month.</p>
+
+    <div id="items"></div>
+    <div id="status" class="status">0 of 3 answered — Month Pending</div>
+  </div>
+
+  <script>
+    const items = [
+      { id: 1, label: "FAMILY MART GROCERIES — 1,800 DR", date: "Dec 12 · Paid on shop card · No receipt", choice: null },
+      { id: 2, label: "CAFE DINNER — 2,400 DR", date: "Dec 15 · Sunday night · No note", choice: null },
+      { id: 3, label: "MALL CLOTHING STORE — 5,500 DR", date: "Dec 19 · Paid on shop card", choice: null }
+    ];
+
+    const options = ["Business Expense", "Owner's Personal", "Ask / Check Later"];
+
+    function render() {
+      const container = document.getElementById("items");
+      container.innerHTML = "";
+      items.forEach((item) => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `<div class="line">${item.label}</div><div class="meta">${item.date}</div>`;
+        const btns = document.createElement("div");
+        btns.className = "btns";
+        options.forEach((opt) => {
+          const btn = document.createElement("button");
+          btn.textContent = opt;
+          if (item.choice === opt) btn.classList.add("active");
+          btn.onclick = () => { item.choice = opt; render(); };
+          btns.appendChild(btn);
+        });
+        card.appendChild(btns);
+        container.appendChild(card);
+      });
+
+      const answered = items.filter((i) => i.choice !== null).length;
+      const status = document.getElementById("status");
+      if (answered === items.length) {
+        status.className = "status ready";
+        status.textContent = "3 of 3 answered — Ready for Reviewer Close!";
+      } else {
+        status.className = "status";
+        status.textContent = `${answered} of ${items.length} answered — Month Pending`;
+      }
+    }
+
+    render();
+  </script>
+</body>
+</html>
