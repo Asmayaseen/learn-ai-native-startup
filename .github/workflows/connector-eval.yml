@@ -1,0 +1,21 @@
+name: Weekly Connector Eval & Gate
+
+on:
+  schedule:
+    - cron: "0 4 * * 1" # Every Monday 04:00 UTC
+  workflow_dispatch:
+
+jobs:
+  eval-gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: venture/product
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npm run build
+      - run: npm test

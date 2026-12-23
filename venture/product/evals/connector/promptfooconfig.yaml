@@ -1,0 +1,9 @@
+description: "Ledger Desk 40-case connector eval (Claude API MCP connector -> staging)"
+providers:
+  - id: anthropic:messages:claude-sonnet-4-20250514
+    config:
+      mcp_server_url: "{{env.LEDGER_DESK_STAGING_MCP_URL}}"
+tests: file://../connector.jsonl
+defaultTest:
+  assert:
+    - type: is-json
