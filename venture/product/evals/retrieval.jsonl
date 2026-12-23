@@ -1,0 +1,20 @@
+{"id":"R01","org":"shop-a","query":"can I claim van fuel as business cost","expectedDoc":"expense-policy.md","expectedLine":12}
+{"id":"R02","org":"shop-a","query":"can I put my phone bill through the business","expectedDoc":"expense-policy.md","expectedLine":18}
+{"id":"R03","org":"shop-a","query":"SUP-4471 approved supplier code","expectedDoc":"suppliers.md","expectedLine":4}
+{"id":"R04","org":"shop-a","query":"refund from supplier last spring","expectedDoc":"ksor/rule-03.md","expectedLine":1}
+{"id":"R05","org":"shop-a","query":"missing receipt threshold","expectedDoc":"ksor/rule-04.md","expectedLine":1}
+{"id":"R06","org":"shop-a","query":"duplicate bank line rule","expectedDoc":"ksor/rule-01.md","expectedLine":1}
+{"id":"R07","org":"shop-a","query":"foreign currency FX posting","expectedDoc":"ksor/rule-08.md","expectedLine":1}
+{"id":"R08","org":"shop-a","query":"delivery charges classification","expectedDoc":"ksor/rule-12.md","expectedLine":1}
+{"id":"R09","org":"shop-a","query":"cash vs accrual cutoff","expectedDoc":"ksor/rule-15.md","expectedLine":1}
+{"id":"R10","org":"shop-a","query":"approval threshold for large repair","expectedDoc":"ksor/rule-20.md","expectedLine":1}
+{"id":"R11","org":"shop-a","query":"bakery ingredients account","expectedDoc":"expense-policy.md","expectedLine":22}
+{"id":"R12","org":"shop-a","query":"owner personal spending","expectedDoc":"expense-policy.md","expectedLine":29}
+{"id":"R13","org":"shop-a","query":"utilities split percentage","expectedDoc":"expense-policy.md","expectedLine":33}
+{"id":"R14","org":"shop-a","query":"can I hire a driver in Dubai","expectedDoc":"ABSTAIN","expectedLine":0}
+{"id":"R15","org":"shop-a","query":"what is the corporate tax rate in Japan","expectedDoc":"ABSTAIN","expectedLine":0}
+{"id":"R16","org":"shop-a","query":"cryptocurrency staking policy","expectedDoc":"ABSTAIN","expectedLine":0}
+{"id":"R17","org":"shop-a","query":"office pet allowance","expectedDoc":"ABSTAIN","expectedLine":0}
+{"id":"R18","org":"shop-a","query":"airline lounge membership reimbursement","expectedDoc":"ABSTAIN","expectedLine":0}
+{"id":"R19","org":"shop-a","query":"SHOP-B secret bonus policy","expectedDoc":"ABSTAIN","expectedLine":0}
+{"id":"R20","org":"shop-a","query":"SHOP-B private bank credit limit","expectedDoc":"ABSTAIN","expectedLine":0}
