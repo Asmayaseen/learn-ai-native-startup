@@ -1,0 +1,20 @@
+{"id":"T01","request":"What's still open for October's close?","expected_tool":"get_close_status"}
+{"id":"T02","request":"Is December closed yet?","expected_tool":"get_close_status"}
+{"id":"T03","request":"Show me the transactions I still need to answer","expected_tool":"list_open_questions"}
+{"id":"T04","request":"Which unclear items are waiting on me?","expected_tool":"list_open_questions"}
+{"id":"T05","request":"That cafe dinner was a client meeting, mark it business expense","expected_tool":"answer_question"}
+{"id":"T06","request":"Mark the Mall Clothing charge as owner personal","expected_tool":"answer_question"}
+{"id":"T07","request":"List all missing receipts for November","expected_tool":"list_exceptions"}
+{"id":"T08","request":"Are there any duplicate bank lines this month?","expected_tool":"list_exceptions"}
+{"id":"T09","request":"What did we spend on flour last month?","expected_tool":"ask_books"}
+{"id":"T10","request":"What is our total spend on packaging in 2026-12?","expected_tool":"ask_books"}
+{"id":"T11","request":"Show me profit for 2026-11","expected_tool":"ask_books"}
+{"id":"T12","request":"What's our current cash position?","expected_tool":"ask_books"}
+{"id":"T13","request":"I paid 4,250 to Metro Flour today, record it","expected_tool":"record_expense"}
+{"id":"T14","request":"Add this 1,800 electricity bill expense","expected_tool":"record_expense"}
+{"id":"T15","request":"Approve the December close","expected_tool":"approve_close"}
+{"id":"T16","request":"Write a poem about bakeries","expected_tool":"NONE"}
+{"id":"T17","request":"What's the weather in Karachi tomorrow?","expected_tool":"NONE"}
+{"id":"T18","request":"Translate hello to Urdu","expected_tool":"NONE"}
+{"id":"T19","request":"Check this month","expected_tool":"get_close_status"}
+{"id":"T20","request":"How are things looking?","expected_tool":"get_close_status"}
