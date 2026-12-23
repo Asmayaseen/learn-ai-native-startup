@@ -1,0 +1,1 @@
+DATABASE_URL=postgres://app_worker:password@your-neon-host.neon.tech/neondb?sslmode=require
