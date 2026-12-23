@@ -31,3 +31,8 @@ One month of books kept and closed for one small retail shop (1–3 outlets): ba
 - Never commit secrets, `.dev.vars`, or real customer/personal data.
 - Never query customer books outside `src/dsor/`.
 - Never alter failing tests to make code pass.
+## Step 28 Debt Decisions
+- CI (.github/workflows/ci.yml) must pass 
+pm run build and 
+pm test before merging to main.
+- FakeLedgerAdapter stays in-memory strictly for fast contract tests; production uses Neon Postgres.
