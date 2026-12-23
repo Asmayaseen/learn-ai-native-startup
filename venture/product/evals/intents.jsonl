@@ -1,0 +1,20 @@
+{"id":"I01","intent":"How are my closes going?","expected_parts":["status_board"]}
+{"id":"I02","intent":"Show me status of December close","expected_parts":["status_board"]}
+{"id":"I03","intent":"Compare this month with last month","expected_parts":["comparison"]}
+{"id":"I04","intent":"Compare flour spend Nov vs Dec","expected_parts":["comparison"]}
+{"id":"I05","intent":"Show me our monthly spend trend","expected_parts":["trend"]}
+{"id":"I06","intent":"How have costs moved over the last 3 months?","expected_parts":["trend"]}
+{"id":"I07","intent":"Which items need my action?","expected_parts":["action_list"]}
+{"id":"I08","intent":"Show open questions I need to review","expected_parts":["action_list"]}
+{"id":"I09","intent":"What is total flour spend for 2026-12?","expected_parts":["single_figure"]}
+{"id":"I10","intent":"Give me December's total profit","expected_parts":["single_figure"]}
+{"id":"I11","intent":"Show close status and open items","expected_parts":["status_board","action_list"]}
+{"id":"I12","intent":"Compare spend and show the 3-month trend","expected_parts":["comparison","trend"]}
+{"id":"I13","intent":"Show December total and what's still open","expected_parts":["single_figure","action_list"]}
+{"id":"I14","intent":"Give me the full monthly overview","expected_parts":["status_board","comparison","action_list"]}
+{"id":"I15","intent":"Which suppliers cost us most this quarter?","expected_parts":["comparison"]}
+{"id":"I16","intent":"List missing receipts to resolve","expected_parts":["action_list"]}
+{"id":"I17","intent":"How is our close pacing?","expected_parts":["status_board"]}
+{"id":"I18","intent":"Write a thank-you email to a supplier","expected_parts":["NONE"]}
+{"id":"I19","intent":"Translate bakery to Urdu","expected_parts":["NONE"]}
+{"id":"I20","intent":"What is the weather in Karachi?","expected_parts":["NONE"]}
