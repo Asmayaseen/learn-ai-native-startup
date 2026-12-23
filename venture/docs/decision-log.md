@@ -1,0 +1,6 @@
+﻿# Decision Log
+
+| Date | Decision | Options Considered | Who Decided | Why | Evidence | What Would Change It |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-23 | Follow Ledger Desk worked example through Steps 00–54, then Domain Switch Fork | Start directly with own domain vs. Ledger Desk first | You | Academy recommends learning all 51 steps on a worked example first, then switching | Step 00 Readiness Check | Strong early validated pull from an existing client before Step 7 |
+| 2026-12-23 | Keep least-access workflow (AI never commits/pushes) | Auto-commit vs. human-in-the-loop review | Rail of the academy | Ensures every change is reviewed and no secrets/PII reach GitHub | Step 01 README | Never (permanent safety rail) |
