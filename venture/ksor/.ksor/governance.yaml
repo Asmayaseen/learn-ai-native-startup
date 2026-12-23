@@ -1,0 +1,8 @@
+version: 1
+record: ledger-desk-ksor
+authorities:
+  knowledge/rules/:
+    owner: human:founder
+    approvers:
+      - human:founder
+    note: "Temporary founder approval using AI-expert route until a qualified accountant (human:expert) joins and re-approves all rules."
