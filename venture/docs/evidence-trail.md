@@ -1,0 +1,8 @@
+# Evidence Trail — Ledger Desk (Step 9 to Step 51)
+
+| Stage / Gate | What Was Believed / Built | What Evidence Said | What Changed |
+| :--- | :--- | :--- | :--- |
+| **Problem & Launch Prep (Steps 9–27)** | Small retail shops struggle with month-end receipts and spreadsheets. | Exact arithmetic, citations/abstention, and strict tenant isolation are non-negotiable for accounting trust. | Moved all totals into deterministic code, added DSoR governed door, and built forced cross-tenant tests. |
+| **Hardening & Production (Steps 28–35)** | Product needed security, privacy filtering, and cross-client gates before scaling. | SOC 2 questionnaires, model subprocessors, and client regressions stall deals early. | Built hybrid privacy filter, owner-only audit logs, 40-case connector eval, 10× load test, and symptom-based SLOs (`venture/docs/security/`, `load-report.md`). |
+| **Economics & Distribution (Steps 36–42)** | Human review vs. model tokens drives cost; plugins and directories need a paid gate. | Synthetic baseline showed human review (`~$12.50/close`) is ~94% of direct cost vs. `~$0.49` model cost. | Priced per accepted close (`$49`/`$129`), kept plugin a free door with server-side paid checks, and automated weekly Founder OS briefs (`launch-gate.md`). |
+| **Scale Architecture (Steps 43–50)** | Workers should learn safely, edge cases map the moat, and internal ops run on workers. | Features are easy to copy; real moat requires edge cases, QBO/external adapters, and owned channels. | Built candidate-only Dreaming + held-out eval gate, 10% canary releases, zero-model `parseStatementLine`, 20-case edge suite, QBO adapter, internal workers, SSO, GTM playbook, 12-month model, and evidence-linked memo. |
